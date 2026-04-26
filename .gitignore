@@ -1,0 +1,10 @@
+images/
+masks/
+__pycache__/
+.gradio/
+*.pyc
+*.pth
+*.jpg
+*.png
+*.webp
+*.avif
